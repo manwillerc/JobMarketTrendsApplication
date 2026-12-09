@@ -48,7 +48,7 @@ select { width: 100%; appearance: none; padding-right: 2.5rem; background-image:
 button { cursor: pointer; }
 button:hover { background: #eaf3f4; }
 select:focus-visible, button:focus-visible { outline: 3px solid #a04a06; outline-offset: 3px; }
-#scatter-summary { color: #405465; font-size: .875rem; margin-top: .75rem; }
+#scatter-summary, #outlook-summary { color: #405465; font-size: .875rem; margin-top: .75rem; }
 
 .employment-bars { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 1.25rem; }
 .bar-label { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; margin-bottom: .45rem; }
@@ -69,3 +69,6 @@ table { width: 100%; border-collapse: collapse; font-size: .875rem; }
 caption { text-align: left; padding: .5rem 0; color: #405465; }
 th, td { text-align: left; padding: .75rem; border-bottom: 1px solid #d4dfe8; }
 th { background: #edf2f6; }
+
+#outlook-chart { overflow-x: auto; }
+#outlook-chart .plot-container { min-width: 600px; }

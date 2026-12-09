@@ -73,6 +73,37 @@
       </details>
       <p class="source">Sources: <a href="https://www.bls.gov/oes/">BLS OEWS</a> (May 2025 wages) and <a href="https://www.bls.gov/emp/">BLS Employment Projections</a> (2025–2035)</p>
     </section>
+    <section class="chart-panel" aria-labelledby="outlook-title">
+      <div class="chart-heading">
+        <div><p class="eyebrow">Growth rankings</p><h2 id="outlook-title">Which occupations are changing fastest?</h2></div>
+        <span class="unit">2025–2035 growth %</span>
+      </div>
+      <p>Compare the ten highest or lowest projected employment growth rates. Percentage change describes the entire decade, not the number of jobs added. Small occupations can have high growth rates.</p>
+      <div class="chart-controls">
+        <label for="outlook-group">Occupation group
+          <select id="outlook-group" disabled><option value="">All occupations</option></select>
+        </label>
+        <label for="outlook-direction">Rank by
+          <select id="outlook-direction" disabled>
+            <option value="highest">Highest growth</option>
+            <option value="lowest">Lowest growth</option>
+          </select>
+        </label>
+      </div>
+      <p id="outlook-summary" role="status" aria-live="polite"></p>
+      <div id="outlook-chart" class="chart" aria-busy="true"><p>Loading growth rankings…</p></div>
+      <details class="data-table">
+        <summary>View ranked occupations as a table</summary>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Ranked occupation growth table">
+          <table>
+            <caption>Ranked occupations · 2025–2035 projected growth</caption>
+            <thead><tr><th scope="col">Occupation</th><th scope="col">Projected growth (%)</th></tr></thead>
+            <tbody id="outlook-rows"></tbody>
+          </table>
+        </div>
+      </details>
+      <p class="source">Source: <a href="https://www.bls.gov/emp/">BLS Employment Projections</a> · United States · 2025–2035</p>
+    </section>
     <section class="limitations" aria-labelledby="limits-title">
       <h2 id="limits-title">Read the numbers in context.</h2>
       <p>These are national estimates, not local salaries or a guarantee of future opportunities. Projections are uncertain. Wage and salary employment estimates exclude self-employment; the projection employment base includes it. Occupations without annual wage estimates are excluded from the pay comparison.</p>
